@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>املاک دیبا | جستجوی خانه رویاها</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="contact-top">
+            <span><i class="fas fa-phone"></i> ۰۲۱-۱۲۳۴۵۶۷۸</span>
+            <span><i class="fas fa-envelope"></i> info@dibarealestate.com</span>
+        </div>
+        <nav class="navbar">
+            <div class="logo">DIBA<span>ESTATE</span></div>
+            <ul class="nav-menu">
+                <li><a href="#">صفحه اصلی</a></li>
+                <li><a href="#">خرید</a></li>
+                <li><a href="#">اجاره</a></li>
+                <li><a href="#" class="add-property">ثبت آگهی رایگان</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Search Hero -->
+    <section class="search-hero">
+        <div class="hero-content">
+            <h1>خانه رویایی خود را پیدا کنید</h1>
+            <p>بزرگترین بانک اطلاعاتی املاک لوکس در شمال تهران</p>
+            
+            <div class="search-box">
+                <select>
+                    <option>نوع ملک</option>
+                    <option>آپارتمان</option>
+                    <option>ویلا</option>
+                </select>
+                <input type="text" placeholder="محله مورد نظر (مثلاً ولنجک)...">
+                <button id="search-btn"><i class="fas fa-search"></i> جستجو</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Properties -->
+    <section class="properties">
+        <div class="container">
+            <h2 class="section-title">پیشنهادات ویژه امروز</h2>
+            <div class="property-grid">
+                
+                <!-- Property Card 1 -->
+                <div class="prop-card">
+                    <div class="prop-img">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Penthouse">
+                        <span class="badge sale">فروشی</span>
+                    </div>
+                    <div class="prop-details">
+                        <h3 class="price">۴۵,۰۰۰,۰۰۰,۰۰۰ تومان</h3>
+                        <h3>پنت‌هاوس ۳۸۰ متری مدرن</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> زعفرانیه، تهران</p>
+                        <div class="specs">
+                            <span><i class="fas fa-bed"></i> ۴ اتاق</span>
+                            <span><i class="fas fa-bath"></i> ۳ حمام</span>
+                            <span><i class="fas fa-ruler-combined"></i> ۳۸۰ متر</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Property Card 2 -->
+                <div class="prop-card">
+                    <div class="prop-img">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Villa">
+                        <span class="badge rent">اجاره‌ای</span>
+                    </div>
+                    <div class="prop-details">
+                        <h3 class="price">۲۵۰ میلیون / ماه</h3>
+                        <h3>ویلای دوبلکس استخردار</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> لواسان، تهران</p>
+                        <div class="specs">
+                            <span><i class="fas fa-bed"></i> ۵ اتاق</span>
+                            <span><i class="fas fa-swimmer"></i> استخر</span>
+                            <span><i class="fas fa-ruler-combined"></i> ۵۰۰ متر</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

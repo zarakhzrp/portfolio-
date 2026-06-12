@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مک‌برگر | تجربه طعم واقعی</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;500;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <div class="logo">Mac<span>Diba</span></div>
+        <div class="cart-icon" id="cart-btn">
+            <i class="fas fa-shopping-basket"></i>
+            <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>طعم واقعی یک <span>برگر افسانه‌ای</span></h1>
+            <p>داغ، لذیذ و با بالاترین کیفیت. همین حالا آنلاین سفارش بده و در کمترین زمان تحویل بگیر!</p>
+            <a href="#menu" class="btn">مشاهده منو</a>
+        </div>
+        <div class="hero-img">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Delicious Burger">
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <h2>محبوب‌ترین‌های منو</h2>
+        <div class="menu-grid">
+            
+            <!-- Item 1 -->
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Double Burger">
+                <h3>دبل چیزبرگر ویژه</h3>
+                <p>دو لایه گوشت خالص، پنیر چدار دوبل، سهم مخصوص</p>
+                <div class="price-row">
+                    <span class="price">۲۴۰,۰۰۰ تومان</span>
+                    <button class="add-to-cart" data-name="دبل چیزبرگر">افزودن</button>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="French Fries">
+                <h3>سیب‌زمینی سرخ‌کرده</h3>
+                <p>سیب‌زمینی ترد طلایی همراه با ادویه مخصوص مک</p>
+                <div class="price-row">
+                    <span class="price">۹۵,۰۰۰ تومان</span>
+                    <button class="add-to-cart" data-name="سیب‌زمینی">افزودن</button>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Drink">
+                <h3>نوشیدنی خنک جار</h3>
+                <p>میکس طبیعی یخ و لیموناد نعناع ویژه</p>
+                <div class="price-row">
+                    <span class="price">۶۰,۰۰۰ تومان</span>
+                    <button class="add-to-cart" data-name="نوشیدنی لیموناد">افزودن</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,241 @@
+:root {
+    --main-dark: #111111;
+    --main-light: #ffffff;
+    --accent-color: #c5a880; /* رنگ طلایی خاکی/کرم لوکس */
+    --gray-bg: #f9f9f9;
+    --text-muted: #666666;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Vazirmatn', sans-serif;
+}
+
+body {
+    background-color: var(--main-light);
+    color: var(--main-dark);
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    border-bottom: 1px solid #eeeeee;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.brand-logo {
+    font-size: 1.6rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.brand-logo span {
+    font-weight: 300;
+    color: var(--accent-color);
+    margin-right: 5px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--main-dark);
+    margin-left: 25px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--accent-color);
+}
+
+.nav-icons {
+    display: flex;
+    gap: 20px;
+    font-size: 1.3rem;
+    cursor: pointer;
+}
+
+.cart-box {
+    position: relative;
+}
+
+#bag-count {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    background: var(--main-dark);
+    color: white;
+    font-size: 0.75rem;
+    padding: 1px 6px;
+    border-radius: 50%;
+}
+
+/* Hero Banner */
+.hero-banner {
+    height: 75vh;
+    background: url('https://images.unsplash.com/photo-1483985988355-763728e1935b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+    position: relative;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.35);
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+}
+
+.hero-text {
+    color: white;
+    max-width: 600px;
+}
+
+.hero-text h2 {
+    font-size: 1.2rem;
+    color: var(--accent-color);
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 1.1rem;
+    margin-bottom: 35px;
+    line-height: 1.8;
+    color: #e0e0e0;
+}
+
+.shop-btn {
+    display: inline-block;
+    background: white;
+    color: var(--main-dark);
+    padding: 14px 40px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+    border: 1px solid white;
+}
+
+.shop-btn:hover {
+    background: transparent;
+    color: white;
+}
+
+/* Products Section */
+.products-section {
+    padding: 80px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 50px;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+}
+
+.product-card {
+    background: white;
+    transition: 0.3s;
+}
+
+.img-container {
+    position: relative;
+    overflow: hidden;
+    height: 380px;
+    background: var(--gray-bg);
+}
+
+.img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s ease;
+}
+
+.quick-add-btn {
+    position: absolute;
+    bottom: -50px;
+    left: 0;
+    width: 100%;
+    background: var(--main-dark);
+    color: white;
+    border: none;
+    padding: 15px 0;
+    cursor: pointer;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.product-card:hover .quick-add-btn {
+    bottom: 0;
+}
+
+.product-card:hover img {
+    transform: scale(1.04);
+}
+
+.product-info {
+    padding: 20px 0;
+    text-align: right;
+}
+
+.product-info h3 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.sizes {
+    margin-bottom: 15px;
+}
+
+.size-badge {
+    display: inline-block;
+    border: 1px solid #ddd;
+    padding: 2px 10px;
+    font-size: 0.8rem;
+    margin-left: 5px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.size-badge.active, .size-badge:hover {
+    background: var(--main-dark);
+    color: white;
+    border-color: var(--main-dark);
+}
+
+.price {
+    display: block;
+    font-weight: 700;
+    color: #333;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar { padding: 20px 5%; }
+    .hero-text h1 { font-size: 2.2rem; }
+    .quick-add-btn { bottom: 0; } /* روی موبایل همیشه دکمه دیده بشه */
+}
